@@ -1,0 +1,221 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0a0f1f;
+  color: #e2e8f0;
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 50px;
+  background: rgba(10, 15, 31, 0.95);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #22c55e;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #e2e8f0;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #22c55e;
+}
+
+nav .btn {
+  padding: 8px 18px;
+  background: #22c55e;
+  color: #0a0f1f !important;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+nav .btn:hover {
+  background: #0a0f1f;
+  border: 2px solid #22c55e;
+  color: #22c55e !important;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 120px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #16a34a, #0ea5e9);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary {
+  background: white;
+  color: #0a0f1f;
+}
+
+.primary:hover {
+  background: #0a0f1f;
+  color: white;
+  border: 2px solid white;
+}
+
+.secondary {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+.secondary:hover {
+  background: white;
+  color: #0a0f1f;
+}
+
+/* PROGRAMS */
+.programs {
+  padding: 80px 20px;
+  text-align: center;
+  background: #111827;
+}
+
+.programs h2 {
+  margin-bottom: 40px;
+  color: #22c55e;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  width: 280px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* COMMUNITY */
+.community {
+  padding: 70px 20px;
+  text-align: center;
+  background: #0f172a;
+}
+
+.community h2 {
+  margin-bottom: 15px;
+  color: #22c55e;
+}
+
+.community-btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: none;
+  background: #22c55e;
+  color: #0a0f1f;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.community-btn:hover {
+  background: transparent;
+  border: 2px solid #22c55e;
+  color: #22c55e;
+}
+
+/* PRICING */
+.pricing {
+  padding: 80px 20px;
+  text-align: center;
+  background: #111827;
+}
+
+.pricing h2 {
+  margin-bottom: 40px;
+  color: #22c55e;
+}
+
+.plans {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.plan {
+  background: #1e293b;
+  padding: 30px;
+  width: 220px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.plan:hover {
+  transform: scale(1.05);
+  background: #334155;
+}
+
+.highlight {
+  border: 2px solid #22c55e;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0a0f1f;
+  color: #94a3b8;
+}
